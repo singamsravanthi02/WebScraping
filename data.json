@@ -1,0 +1,160 @@
+{
+  "_note": "59 companies + 3 free APIs — MNCs, Indian product cos, unicorn startups, banks, govt",
+
+  "internshala": {
+    "base": "https://internshala.com",
+    "category_map": {
+      "Software Engineer": "computer-science",
+      "Python Developer": "python",
+      "Java Developer": "java",
+      "Full Stack Developer": "web-development",
+      "Frontend Developer": "web-development",
+      "Backend Developer": "web-development",
+      "Data Scientist": "data-science",
+      "Data Analyst": "data-science",
+      "AI/ML Engineer": "artificial-intelligence",
+      "DevOps Engineer": "devops",
+      "Cloud Engineer": "cloud-computing",
+      "Cybersecurity Engineer": "cyber-security",
+      "QA/Test Engineer": "testing",
+      "Mobile App Developer": "app-development",
+      "Business Analyst": "business-analytics",
+      "Embedded Systems Engineer": "electronics",
+      "Electrical Engineer": "electrical-engineering",
+      "Mechanical Engineer": "mechanical-engineering",
+      "Civil Engineer": "civil-engineering"
+    },
+    "location_map": {
+      "Hyderabad": "hyderabad",
+      "Bengaluru": "bangalore",
+      "Chennai": "chennai",
+      "Mumbai": "mumbai",
+      "Delhi": "delhi",
+      "Pune": "pune",
+      "Remote": "work-from-home"
+    }
+  },
+
+  "remotive_categories": {
+    "Software Engineer": "software-dev",
+    "Python Developer": "software-dev",
+    "Java Developer": "software-dev",
+    "Full Stack Developer": "software-dev",
+    "Frontend Developer": "software-dev",
+    "Backend Developer": "software-dev",
+    "Mobile App Developer": "software-dev",
+    "AI/ML Engineer": "data",
+    "Data Scientist": "data",
+    "Data Analyst": "data",
+    "DevOps Engineer": "devops-sysadmin",
+    "Cloud Engineer": "devops-sysadmin",
+    "QA/Test Engineer": "qa",
+    "Cybersecurity Engineer": "security",
+    "Business Analyst": "business"
+  },
+
+  "companies": [
+    {"name":"TCS","careers_url":"https://www.tcs.com/careers","company_type":"Service Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/tcs.com","tier":"A"},
+    {"name":"Infosys","careers_url":"https://career.infosys.com/joblist","company_type":"Service Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/infosys.com","tier":"A"},
+    {"name":"Wipro","careers_url":"https://careers.wipro.com/careers-home/jobs","company_type":"Service Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/wipro.com","tier":"A"},
+    {"name":"HCL Technologies","careers_url":"https://www.hcltech.com/careers","company_type":"Service Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/hcltech.com","tier":"A"},
+    {"name":"Capgemini","careers_url":"https://www.capgemini.com/in-en/careers/","company_type":"Service Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/capgemini.com","tier":"A"},
+    {"name":"Cognizant","careers_url":"https://careers.cognizant.com/global/en","company_type":"Service Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/cognizant.com","tier":"A"},
+    {"name":"Accenture","careers_url":"https://www.accenture.com/in-en/careers","company_type":"Service Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/accenture.com","tier":"A"},
+    {"name":"Tech Mahindra","careers_url":"https://careers.techmahindra.com","company_type":"Service Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/techmahindra.com","tier":"A"},
+    {"name":"LTIMindtree","careers_url":"https://careers.ltimindtree.com","company_type":"Service Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/ltimindtree.com","tier":"A"},
+    {"name":"Mphasis","careers_url":"https://careers.mphasis.com","company_type":"Service Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/mphasis.com","tier":"B"},
+    {"name":"Hexaware","careers_url":"https://hexaware.com/careers/","company_type":"Service Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/hexaware.com","tier":"B"},
+
+    {"name":"Google","careers_url":"https://careers.google.com/jobs/results/?employment_type=FULL_TIME&jex=ENTRY_LEVEL","company_type":"MNC","domain":"AI_and_Automation","logo":"https://logo.clearbit.com/google.com","tier":"A"},
+    {"name":"Microsoft","careers_url":"https://jobs.careers.microsoft.com/global/en/search?q={role}&l={location}&exp=Entrylevel","company_type":"MNC","domain":"AI_and_Automation","logo":"https://logo.clearbit.com/microsoft.com","tier":"A"},
+    {"name":"Amazon","careers_url":"https://www.amazon.jobs/en/search?base_query={role}&loc_query={location}&experience_ids=1","company_type":"MNC","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/amazon.com","tier":"A"},
+    {"name":"IBM","careers_url":"https://www.ibm.com/in-en/careers","company_type":"MNC","domain":"AI_and_Automation","logo":"https://logo.clearbit.com/ibm.com","tier":"A"},
+    {"name":"Oracle","careers_url":"https://www.oracle.com/in/careers/","company_type":"MNC","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/oracle.com","tier":"A"},
+    {"name":"SAP","careers_url":"https://jobs.sap.com","company_type":"MNC","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/sap.com","tier":"A"},
+    {"name":"Adobe","careers_url":"https://careers.adobe.com","company_type":"MNC","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/adobe.com","tier":"A"},
+    {"name":"Cisco","careers_url":"https://jobs.cisco.com","company_type":"MNC","domain":"Cloud_DevOps","logo":"https://logo.clearbit.com/cisco.com","tier":"A"},
+    {"name":"Salesforce","careers_url":"https://www.salesforce.com/company/careers/","company_type":"MNC","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/salesforce.com","tier":"A"},
+    {"name":"Intel","careers_url":"https://jobs.intel.com/en/search-jobs","company_type":"MNC","domain":"Embedded_Systems","logo":"https://logo.clearbit.com/intel.com","tier":"A"},
+    {"name":"Qualcomm","careers_url":"https://careers.qualcomm.com/careers","company_type":"MNC","domain":"Embedded_Systems","logo":"https://logo.clearbit.com/qualcomm.com","tier":"A"},
+    {"name":"Dell","careers_url":"https://jobs.dell.com","company_type":"MNC","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/dell.com","tier":"A"},
+    {"name":"VMware","careers_url":"https://careers.vmware.com","company_type":"MNC","domain":"Cloud_DevOps","logo":"https://logo.clearbit.com/vmware.com","tier":"A"},
+
+    {"name":"Zoho","careers_url":"https://careers.zohocorp.com/jobs/Careers","company_type":"Product Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/zoho.com","tier":"A"},
+    {"name":"Freshworks","careers_url":"https://careers.freshworks.com/jobs","company_type":"Product Company","domain":"AI_and_Automation","logo":"https://logo.clearbit.com/freshworks.com","tier":"A"},
+    {"name":"Razorpay","careers_url":"https://razorpay.com/jobs/","company_type":"Product Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/razorpay.com","tier":"A"},
+    {"name":"PhonePe","careers_url":"https://careers.phonepe.com/openpositions","company_type":"Product Company","domain":"AI_and_Automation","logo":"https://logo.clearbit.com/phonepe.com","tier":"A"},
+    {"name":"Flipkart","careers_url":"https://www.flipkartcareers.com","company_type":"Product Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/flipkart.com","tier":"A"},
+    {"name":"Postman","careers_url":"https://www.postman.com/careers/","company_type":"Product Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/postman.com","tier":"A"},
+    {"name":"BrowserStack","careers_url":"https://www.browserstack.com/careers","company_type":"Product Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/browserstack.com","tier":"A"},
+    {"name":"Druva","careers_url":"https://www.druva.com/company/careers/","company_type":"Product Company","domain":"Cloud_DevOps","logo":"https://logo.clearbit.com/druva.com","tier":"B"},
+    {"name":"Hasura","careers_url":"https://hasura.io/careers/","company_type":"Product Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/hasura.io","tier":"B"},
+
+    {"name":"Swiggy","careers_url":"https://careers.swiggy.com/#/careers","company_type":"Startup","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/swiggy.com","tier":"A"},
+    {"name":"Zomato","careers_url":"https://www.zomato.com/careers","company_type":"Startup","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/zomato.com","tier":"A"},
+    {"name":"CRED","careers_url":"https://careers.cred.club","company_type":"Startup","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/cred.club","tier":"A"},
+    {"name":"Groww","careers_url":"https://groww.in/careers","company_type":"Startup","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/groww.in","tier":"A"},
+    {"name":"Meesho","careers_url":"https://careers.meesho.io","company_type":"Startup","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/meesho.com","tier":"A"},
+    {"name":"Ola","careers_url":"https://www.olacabs.com/careers","company_type":"Startup","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/olacabs.com","tier":"A"},
+    {"name":"Paytm","careers_url":"https://jobs.paytm.com","company_type":"Product Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/paytm.com","tier":"A"},
+    {"name":"Dream11","careers_url":"https://dream11.com/careers","company_type":"Startup","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/dream11.com","tier":"B"},
+    {"name":"Zepto","careers_url":"https://www.zeptonow.com/careers","company_type":"Startup","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/zeptonow.com","tier":"B"},
+    {"name":"Nykaa","careers_url":"https://www.nykaa.com/careers","company_type":"Product Company","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/nykaa.com","tier":"B"},
+    {"name":"Urban Company","careers_url":"https://www.urbancompany.com/careers","company_type":"Startup","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/urbancompany.com","tier":"B"},
+    {"name":"InMobi","careers_url":"https://www.inmobi.com/company/careers","company_type":"Product Company","domain":"AI_and_Automation","logo":"https://logo.clearbit.com/inmobi.com","tier":"B"},
+    {"name":"ShareChat","careers_url":"https://sharechat.com/careers","company_type":"Startup","domain":"AI_and_Automation","logo":"https://logo.clearbit.com/sharechat.com","tier":"B"},
+    {"name":"Darwinbox","careers_url":"https://darwinbox.com/careers","company_type":"Startup","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/darwinbox.com","tier":"B"},
+    {"name":"MindTickle","careers_url":"https://www.mindtickle.com/careers/","company_type":"Startup","domain":"AI_and_Automation","logo":"https://logo.clearbit.com/mindtickle.com","tier":"B"},
+
+    {"name":"HDFC Bank","careers_url":"https://www.hdfcbank.com/personal/about-us/careers","company_type":"Bank","domain":"Cybersecurity","logo":"https://logo.clearbit.com/hdfcbank.com","tier":"A"},
+    {"name":"ICICI Bank","careers_url":"https://www.icicicareers.com","company_type":"Bank","domain":"Cybersecurity","logo":"https://logo.clearbit.com/icicibank.com","tier":"A"},
+    {"name":"Axis Bank","careers_url":"https://www.axisbank.com/careers","company_type":"Bank","domain":"Cybersecurity","logo":"https://logo.clearbit.com/axisbank.com","tier":"A"},
+    {"name":"Kotak Mahindra Bank","careers_url":"https://www.kotak.com/en/careers.html","company_type":"Bank","domain":"Cybersecurity","logo":"https://logo.clearbit.com/kotak.com","tier":"A"},
+    {"name":"State Bank of India","careers_url":"https://sbi.co.in/web/careers","company_type":"Bank","domain":"Data_Science","logo":"https://logo.clearbit.com/sbi.co.in","tier":"A"},
+    {"name":"Punjab National Bank","careers_url":"https://www.pnbindia.in/recruitment.html","company_type":"Bank","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/pnbindia.in","tier":"B"},
+
+    {"name":"ISRO","careers_url":"https://www.isro.gov.in/Careers.html","company_type":"Government","domain":"Embedded_Systems","logo":"https://logo.clearbit.com/isro.gov.in","tier":"A"},
+    {"name":"DRDO","careers_url":"https://www.drdo.gov.in/career","company_type":"Government","domain":"Cybersecurity","logo":"https://logo.clearbit.com/drdo.gov.in","tier":"A"},
+    {"name":"C-DAC","careers_url":"https://www.cdac.in/index.aspx?id=careers","company_type":"Government","domain":"AI_and_Automation","logo":"https://logo.clearbit.com/cdac.in","tier":"A"},
+    {"name":"BHEL","careers_url":"https://careers.bhel.in","company_type":"Government","domain":"Embedded_Systems","logo":"https://logo.clearbit.com/bhel.in","tier":"B"},
+    {"name":"NIC","careers_url":"https://www.nic.in/careers/","company_type":"Government","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/nic.in","tier":"B"},
+    {"name":"BSNL","careers_url":"https://www.bsnl.co.in/opencms/bsnl/BSNL/careers/","company_type":"Government","domain":"Software_Product_Engineering","logo":"https://logo.clearbit.com/bsnl.co.in","tier":"B"}
+  ],
+
+  "domains": [
+    "Software_Product_Engineering",
+    "AI_and_Automation",
+    "Data_Science",
+    "Cybersecurity",
+    "Cloud_DevOps",
+    "Embedded_Systems"
+  ],
+
+  "company_types": ["Startup","MNC","Product Company","Service Company","Bank","Government"],
+
+  "roles": [
+    "Software Engineer","Python Developer","Java Developer","Full Stack Developer",
+    "Frontend Developer","Backend Developer","Data Analyst","Data Scientist",
+    "AI/ML Engineer","DevOps Engineer","Cloud Engineer","Cybersecurity Engineer",
+    "QA/Test Engineer","Business Analyst","Mobile App Developer",
+    "Embedded Systems Engineer","Electrical Engineer","Mechanical Engineer","Civil Engineer"
+  ],
+
+  "skill_keywords": {
+    "Software Engineer":        ["python","java","c++","algorithms","data structures","system design","git"],
+    "Python Developer":         ["python","django","flask","fastapi","pandas","numpy","sql"],
+    "Java Developer":           ["java","spring","hibernate","maven","microservices","jvm","sql"],
+    "Full Stack Developer":     ["react","node.js","mongodb","sql","rest api","html","css","javascript"],
+    "Frontend Developer":       ["react","angular","vue","html","css","javascript","typescript","figma"],
+    "Backend Developer":        ["node.js","python","java","rest api","sql","nosql","redis","docker"],
+    "Data Analyst":             ["sql","excel","power bi","tableau","python","pandas","statistics"],
+    "Data Scientist":           ["python","machine learning","sklearn","tensorflow","statistics","sql","pandas"],
+    "AI/ML Engineer":           ["python","pytorch","tensorflow","llm","nlp","transformers","mlops","docker"],
+    "DevOps Engineer":          ["docker","kubernetes","aws","ci/cd","terraform","linux","ansible","jenkins"],
+    "Cloud Engineer":           ["aws","azure","gcp","terraform","kubernetes","networking","iam"],
+    "Cybersecurity Engineer":   ["penetration testing","network security","siem","owasp","python","linux"],
+    "QA/Test Engineer":         ["selenium","pytest","jira","postman","api testing","sql","test plans"],
+    "Business Analyst":         ["sql","excel","power bi","requirements gathering","agile","jira"],
+    "Mobile App Developer":     ["flutter","react native","kotlin","swift","firebase","rest api","ui/ux"]
+  }
+}

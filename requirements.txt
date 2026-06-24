@@ -1,0 +1,10 @@
+flask==3.0.3
+flask-cors==4.0.0
+requests==2.32.3
+beautifulsoup4==4.12.3
+fake-useragent==1.5.1
+# lxml is optional (faster parsing) — skip if you get a C++ build error on Windows
+# lxml==5.2.2
+cloudscraper==1.2.71
+apscheduler==3.10.4
+pytz==2024.1
